@@ -1,57 +1,137 @@
-.login-page {
-  width: 100vw;
-  height: calc(100vh);
+
+body {
+  font-family: Arial, sans-serif;
+  background-image: url("https://wallpapers.com/images/featured/sky-blue-background-klsgg0p0wj4pd0cg.jpg");
+
+  color: #fff;
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
-  color: white;
-  text-shadow: -1px 2px 6px rgba(2, 48, 71, 0.54);
-  background: rgb(0, 204, 255);
-  background: linear-gradient(
-    90deg,
-    rgba(0, 204, 255, 1) 0%,
-    rgba(115, 33, 188, 1) 100%
-  );
+ 
+  margin: 0;
 }
-/* #219ebc */
-
-.login-page p {
-  font-size: 50px;
-  font-weight: bold;
+.container {
+  background: #fff;
+  color: #000;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 950px;
+  max-width: 100%;
+  overflow: hidden;
+  display: flex;
+  position: relative;
+  margin-top: 10%;
+}
+.left-panel {
+  background: linear-gradient(135deg, #4B007D, #31005D);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  width: 45%;
+  color: #fff;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5); /* Add white shadow */
+}
+.left-panel h2 {
+  font-size: 24px;
+  text-align: center;
+  margin: 0 0 20px;
+  font-family: 'Roboto', Arial, sans-serif;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+.left-panel h2:hover {
+  color: #FFD700;
+}
+.animate-slide-in {
+  animation: slideInRight 0.5s ease-in-out;
 }
 
-/* GOOGLE BUTTOn */
+@keyframes slideInRight {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.image-container {
+  margin-bottom: 20px; /* Adjust margin as needed */
+}
+
 .login-with-google-btn {
-  cursor: pointer;
-  transition: background-color 0.3s, box-shadow 0.3s;
-  padding: 5px 16px 12px 42px;
+  width: 200px; /* Adjust width as needed */
+  padding: 15px; /* Adjust padding as needed */
+  font-size: 16px; /* Adjust font size as needed */
+}
+
+.login-with-google-btn {
+  background-color: #db4437; /* Google Red */
+  color: white;
   border: none;
-  border-radius: 3px;
-  box-shadow: 0 -1px 0 rgba(0, 0, 0, 0.04), 0 1px 1px rgba(0, 0, 0, 0.25);
-  font-size: 25px;
-  font-weight: 500;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
-    Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
-  background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGcgZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMTcuNiA5LjJsLS4xLTEuOEg5djMuNGg0LjhDMTMuNiAxMiAxMyAxMyAxMiAxMy42djIuMmgzYTguOCA4LjggMCAwIDAgMi42LTYuNnoiIGZpbGw9IiM0Mjg1RjQiIGZpbGwtcnVsZT0ibm9uemVybyIvPjxwYXRoIGQ9Ik05IDE4YzIuNCAwIDQuNS0uOCA2LTIuMmwtMy0yLjJhNS40IDUuNCAwIDAgMS04LTIuOUgxVjEzYTkgOSAwIDAgMCA4IDV6IiBmaWxsPSIjMzRBODUzIiBmaWxsLXJ1bGU9Im5vbnplcm8iLz48cGF0aCBkPSJNNCAxMC43YTUuNCA1LjQgMCAwIDEgMC0zLjRWNUgxYTkgOSAwIDAgMCAwIDhsMy0yLjN6IiBmaWxsPSIjRkJCQzA1IiBmaWxsLXJ1bGU9Im5vbnplcm8iLz48cGF0aCBkPSJNOSAzLjZjMS4zIDAgMi41LjQgMy40IDEuM0wxNSAyLjNBOSA5IDAgMCAwIDEgNWwzIDIuNGE1LjQgNS40IDAgMCAxIDUtMy43eiIgZmlsbD0iI0VBNDMzNSIgZmlsbC1ydWxlPSJub256ZXJvIi8+PHBhdGggZD0iTTAgMGgxOHYxOEgweiIvPjwvZz48L3N2Zz4=);
-  background-color: white;
-  background-repeat: no-repeat;
-  background-position: 12px 11px;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
 }
+
 .login-with-google-btn:hover {
-  box-shadow: 0 -1px 0 rgba(0, 0, 0, 0.04), 0 2px 4px rgba(0, 0, 0, 0.25);
+  background-color: #c13584; /* Google Pink */
 }
-.login-with-google-btn:active {
-  background-color: #eeeeee;
+
+.google-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
 }
-.login-with-google-btn:focus {
-  outline: none;
-  box-shadow: 0 -1px 0 rgba(0, 0, 0, 0.04), 0 2px 4px rgba(0, 0, 0, 0.25),
-    0 0 0 3px #c8dafc;
+
+
+.left-panel .icon-container {
+  background: #31005D;
+  border-radius: 15px;
+  padding: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
 }
-.login-with-google-btn:disabled {
-  filter: grayscale(100%);
-  background-color: #ebebeb;
-  box-shadow: 0 -1px 0 rgba(0, 0, 0, 0.04), 0 1px 1px rgba(0, 0, 0, 0.25);
-  cursor: not-allowed;
+.left-panel .icon-container img {
+  width: 150px;
+}
+.right-panel {
+  padding: 40px;
+  width: 50%;
+  margin-left: -30px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 2;
+  position: relative;
+  font-family: 'Roboto', Arial, sans-serif;
+}
+.right-panel p {
+  font-size: 24px;
+  color: #fff;
+  text-align: center;
+  background-color: #31005D;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.right-panel p:hover {
+  color: #FFD700;
 }

@@ -7,12 +7,13 @@ import { getFirestore } from "firebase/firestore";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyApAHHVSD-9BId-GMj7BAA0IUX91LeosB0",
-  authDomain: "expense-tracker-d14e8.firebaseapp.com",
-  projectId: "expense-tracker-d14e8",
-  storageBucket: "expense-tracker-d14e8.appspot.com",
-  messagingSenderId: "738196435189",
-  appId: "1:738196435189:web:007916e2e57f751fe6d5bc",
+  apiKey: "AIzaSyBt54rVv4mGQgPwpk_7-CxAosLfSMpuw_Q",
+  authDomain: "expense-tracker-71fc9.firebaseapp.com",
+  projectId: "expense-tracker-71fc9",
+  storageBucket: "expense-tracker-71fc9.appspot.com",
+  messagingSenderId: "405385434314",
+  appId: "1:405385434314:web:47bd5e3227cf084d9f9033",
+  measurementId: "G-WMMZY60W0L"
 };
 
 // Initialize Firebase
